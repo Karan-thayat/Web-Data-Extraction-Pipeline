@@ -1,0 +1,254 @@
+{
+  "job_id": 2,
+  "status": "completed",
+  "started_at": "2026-12-22T21:31:29.243+00:00",
+  "finished_at": "2026-12-22T21:35:38.494+00:00",
+  "validated_at": "2026-12-22T21:35:39.258+00:00",
+  "execution_seconds": 249.251,
+  "websites_processed": 5,
+  "sources_processed": 7,
+  "pages_processed": 113,
+  "total_records_extracted": 2186,
+  "failed_requests": 0,
+  "duplicate_records_removed": 0,
+  "invalid_records": 0,
+  "incomplete_records": 0,
+  "manual_review": 0,
+  "final_valid_records": 2186,
+  "valid_record_yield_pct": 100.0,
+  "by_source": {
+    "books": {
+      "url": "https://books.toscrape.com/",
+      "pages": 50,
+      "records": 1000,
+      "next_url": null,
+      "valid": 1000,
+      "duplicate": 0,
+      "invalid": 0,
+      "incomplete": 0,
+      "review": 0
+    },
+    "laptops": {
+      "url": "https://webscraper.io/test-sites/e-commerce/static/computers/laptops",
+      "pages": 20,
+      "records": 117,
+      "next_url": null,
+      "valid": 117,
+      "duplicate": 0,
+      "invalid": 0,
+      "incomplete": 0,
+      "review": 0
+    },
+    "quotes": {
+      "url": "https://quotes.toscrape.com/js/",
+      "pages": 10,
+      "records": 100,
+      "next_url": null,
+      "valid": 100,
+      "duplicate": 0,
+      "invalid": 0,
+      "incomplete": 0,
+      "review": 0
+    },
+    "countries": {
+      "url": "https://www.scrapethissite.com/pages/simple/",
+      "pages": 1,
+      "records": 250,
+      "next_url": null,
+      "valid": 250,
+      "duplicate": 0,
+      "invalid": 0,
+      "incomplete": 0,
+      "review": 0
+    },
+    "hockey": {
+      "url": "https://www.scrapethissite.com/pages/forms/",
+      "pages": 24,
+      "records": 582,
+      "next_url": null,
+      "valid": 582,
+      "duplicate": 0,
+      "invalid": 0,
+      "incomplete": 0,
+      "review": 0
+    },
+    "films": {
+      "url": "https://www.scrapethissite.com/pages/ajax-javascript/",
+      "pages": 6,
+      "records": 87,
+      "next_url": null,
+      "valid": 87,
+      "duplicate": 0,
+      "invalid": 0,
+      "incomplete": 0,
+      "review": 0
+    },
+    "restaurants": {
+      "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?%24select=distinct+camis%2Cdba%2Cboro%2Cbuilding%2Cstreet%2Czipcode%2Cphone%2Ccuisine_description&%24order=camis&%24limit=25&%24offset=0",
+      "pages": 2,
+      "records": 50,
+      "next_url": null,
+      "valid": 50,
+      "duplicate": 0,
+      "invalid": 0,
+      "incomplete": 0,
+      "review": 0
+    }
+  },
+  "by_website": {
+    "books.toscrape.com": {
+      "pages": 50,
+      "records": 1000,
+      "valid": 1000,
+      "duplicate": 0,
+      "invalid": 0,
+      "incomplete": 0,
+      "review": 0
+    },
+    "webscraper.io": {
+      "pages": 20,
+      "records": 117,
+      "valid": 117,
+      "duplicate": 0,
+      "invalid": 0,
+      "incomplete": 0,
+      "review": 0
+    },
+    "quotes.toscrape.com": {
+      "pages": 10,
+      "records": 100,
+      "valid": 100,
+      "duplicate": 0,
+      "invalid": 0,
+      "incomplete": 0,
+      "review": 0
+    },
+    "www.scrapethissite.com": {
+      "pages": 31,
+      "records": 919,
+      "valid": 919,
+      "duplicate": 0,
+      "invalid": 0,
+      "incomplete": 0,
+      "review": 0
+    },
+    "data.cityofnewyork.us": {
+      "pages": 2,
+      "records": 50,
+      "valid": 50,
+      "duplicate": 0,
+      "invalid": 0,
+      "incomplete": 0,
+      "review": 0
+    }
+  },
+  "missing_value_pct": {
+    "products": {
+      "product_name": 0.0,
+      "category": 0.0,
+      "price": 0.0,
+      "currency": 0.0,
+      "rating": 0.0,
+      "availability": 10.47,
+      "description": 89.53,
+      "product_url": 0.0,
+      "image_url": 0.0,
+      "source": 0.0,
+      "source_url": 0.0,
+      "scraped_at": 0.0
+    },
+    "quotes": {
+      "quote": 0.0,
+      "author": 0.0,
+      "tags": 3.0,
+      "source": 0.0,
+      "source_url": 0.0,
+      "scraped_at": 0.0
+    },
+    "countries": {
+      "country": 0.0,
+      "capital": 3.2,
+      "population": 0.0,
+      "area_km2": 0.0,
+      "source": 0.0,
+      "source_url": 0.0,
+      "scraped_at": 0.0
+    },
+    "hockey": {
+      "team": 0.0,
+      "year": 0.0,
+      "wins": 0.0,
+      "losses": 0.0,
+      "ot_losses": 38.49,
+      "win_pct": 0.0,
+      "goals_for": 0.0,
+      "goals_against": 0.0,
+      "goal_diff": 0.0,
+      "source": 0.0,
+      "source_url": 0.0,
+      "scraped_at": 0.0
+    },
+    "films": {
+      "title": 0.0,
+      "year": 0.0,
+      "nominations": 0.0,
+      "awards": 0.0,
+      "best_picture": 0.0,
+      "source": 0.0,
+      "source_url": 0.0,
+      "scraped_at": 0.0
+    },
+    "businesses": {
+      "business_name": 0.0,
+      "category": 18.0,
+      "website": 100.0,
+      "email": 100.0,
+      "phone": 18.0,
+      "address": 0.0,
+      "city": 0.0,
+      "country": 0.0,
+      "source": 0.0,
+      "source_url": 0.0,
+      "scraped_at": 0.0
+    }
+  },
+  "failure_reasons": {},
+  "scraping_errors": [],
+  "verifications": [
+    {
+      "job_id": 2,
+      "position": 1,
+      "outcome": "match",
+      "note": "Compared title, GBP price, rating and stock status with the catalogue listing.",
+      "checked_at": "2026-12-22T21:37:15.309+00:00"
+    },
+    {
+      "job_id": 2,
+      "position": 251,
+      "outcome": "match",
+      "note": "Compared title, GBP price, rating and stock status with the catalogue listing.",
+      "checked_at": "2026-12-22T21:37:15.315+00:00"
+    },
+    {
+      "job_id": 2,
+      "position": 501,
+      "outcome": "match",
+      "note": "Compared title, GBP price, rating and stock status with the catalogue listing.",
+      "checked_at": "2026-12-22T21:37:15.341+00:00"
+    },
+    {
+      "job_id": 2,
+      "position": 750,
+      "outcome": "match",
+      "note": "Compared title, GBP price, rating and stock status with the catalogue listing.",
+      "checked_at": "2026-12-22T21:37:15.344+00:00"
+    },
+    {
+      "job_id": 2,
+      "position": 1000,
+      "outcome": "match",
+      "note": "Compared title, GBP price, rating and stock status with the catalogue listing.",
+      "checked_at": "2026-12-22T21:37:15.349+00:00"
+    }
+  ]
+}

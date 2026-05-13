@@ -1,0 +1,75 @@
+{
+  "sources": [
+    {
+      "name": "books",
+      "url": "https://books.toscrape.com/",
+      "scraper": "beautifulsoup",
+      "parser": "books",
+      "max_pages": 50,
+      "request_delay": 2,
+      "category": "Books",
+      "rating_max": 5,
+      "rating_min": 1
+    },
+    {
+      "name": "laptops",
+      "url": "https://webscraper.io/test-sites/e-commerce/static/computers/laptops",
+      "scraper": "scrapy",
+      "parser": "catalogue",
+      "max_pages": 20,
+      "request_delay": 2,
+      "category": "Laptops",
+      "rating_max": 5
+    },
+    {
+      "name": "quotes",
+      "url": "https://quotes.toscrape.com/js/",
+      "scraper": "playwright",
+      "parser": "quotes",
+      "max_pages": 10,
+      "request_delay": 2
+    },
+    {
+      "name": "scroll",
+      "url": "https://quotes.toscrape.com/scroll",
+      "scraper": "playwright",
+      "parser": "scroll",
+      "max_pages": 10,
+      "request_delay": 2,
+      "enabled": false
+    },
+    {
+      "name": "countries",
+      "url": "https://www.scrapethissite.com/pages/simple/",
+      "scraper": "selenium",
+      "parser": "countries",
+      "max_pages": 1,
+      "request_delay": 2
+    },
+    {
+      "name": "hockey",
+      "url": "https://www.scrapethissite.com/pages/forms/",
+      "scraper": "selenium",
+      "parser": "hockey",
+      "max_pages": 30,
+      "request_delay": 2
+    },
+    {
+      "name": "films",
+      "url": "https://www.scrapethissite.com/pages/ajax-javascript/",
+      "scraper": "selenium",
+      "parser": "films",
+      "max_pages": 6,
+      "request_delay": 2
+    },
+    {
+      "name": "restaurants",
+      "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?%24select=distinct+camis%2Cdba%2Cboro%2Cbuilding%2Cstreet%2Czipcode%2Cphone%2Ccuisine_description&%24order=camis&%24limit=25&%24offset=0",
+      "scraper": "scrapy",
+      "parser": "restaurants",
+      "max_pages": 2,
+      "request_delay": 2,
+      "region": "US"
+    }
+  ]
+}

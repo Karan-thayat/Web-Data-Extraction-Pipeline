@@ -1,0 +1,5 @@
+# CSV uses CRLF record separators. Preserve whitespace inside extracted multiline fields.
+*.csv -text whitespace=cr-at-eol
+samples/raw_products.csv -text whitespace=cr-at-eol,-blank-at-eol
+*.xlsx binary
+*.png binary

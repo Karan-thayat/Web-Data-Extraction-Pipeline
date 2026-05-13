@@ -1,0 +1,16 @@
+requests>=2.32,<3
+beautifulsoup4>=4.12,<5
+Scrapy>=2.13,<3
+selenium>=4.30,<5
+playwright>=1.51,<2
+pandas>=2.2,<4
+openpyxl>=3.1,<4
+rapidfuzz>=3.10,<4
+phonenumbers>=8.13,<10
+email-validator>=2.2,<3
+ftfy>=6.3,<7
+protego>=0.4,<1
+streamlit>=1.52,<2
+pytest>=8.3,<10
+pycountry>=24.6,<27
+filelock>=3.16,<4
